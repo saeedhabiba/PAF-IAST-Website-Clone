@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <!-- FAVICON START -->
+<link rel="icon" type="image/png" href="favicon (2).png">
+<!-- FAVICON END -->
+
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>PAF-IAST | Pak-Austria Fachhochschule</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a href="#"><i class="fas fa-phone-alt"></i> +923445512170</a>
+        <a href="mailto:saeedhabiba091@gmail.com"><i class="fas fa-envelope"></i> saeedhabiba091@gmail.com</a>
+        <a href="#" class="hide-sm"><i class="fas fa-map-marker-alt"></i> Mang, Haripur, KPK</a>
+      </div>
+      <div class="topbar-right">
+        <a href="#" class="tb-link">LMS</a>
+        <a href="#" class="tb-link">Alumni</a>
+        <a href="#" class="tb-link">Email</a>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="main-header" id="mainHeader">
+    <div class="header-inner">
+     <a href="#" class="logo-wrap">
+    <!-- LOGO IMAGE START -->
+    <img src="pafiast logo.png" alt="PAF-IAST Logo" class="logo-img">
+    <!-- LOGO IMAGE END -->
+
+
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li class="has-dropdown">
+            <a href="#study">Study <i class="fas fa-chevron-down fa-xs"></i></a>
+            <ul class="dropdown">
+              <li><a href="#study">Engineering Programs</a></li>
+              <li><a href="#study">Computing Programs</a></li>
+              <li><a href="#study">Management Sciences</a></li>
+              <li><a href="#study">Graduate Programs</a></li>
+            </ul>
+          </li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="#admissions" class="btn-apply">Apply Now</a>
+        <button class="hamburger" id="hamburgerBtn">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- SIDE MENU -->
+  <div class="side-menu" id="sideMenu">
+    <button class="side-menu-close" id="sideMenuClose"><i class="fas fa-times"></i></button>
+    <div class="side-menu-inner">
+      <div class="smi-logo">PAF-IAST</div>
+      <ul class="side-menu-links">
+        <li><a href="#"><i class="fas fa-calendar-alt"></i> Events</a></li>
+        <li><a href="#"><i class="fas fa-th-large"></i> Portals</a></li>
+        <li><a href="#"><i class="fas fa-globe"></i> International</a></li>
+        <li><a href="#techpark"><i class="fas fa-industry"></i> Technology Park</a></li>
+        <li><a href="#"><i class="fas fa-file-contract"></i> Tenders</a></li>
+        <li><a href="#"><i class="fas fa-download"></i> Downloads</a></li>
+        <li><a href="#"><i class="fas fa-briefcase"></i> Careers</a></li>
+      </ul>
+      <div class="side-menu-contact">
+        <h4>Get In Touch</h4>
+        <p><i class="fas fa-phone-alt"></i> +923445512170</p>
+        <p><i class="fas fa-envelope"></i> info@paf-iast.edu.pk</p>
+      </div>
+    </div>
+  </div>
+  <div class="overlay" id="overlay"></div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-slider" id="heroSlider">
+      <div class="hero-slide active" style="background-image:url('pm.jpg')">
+        <div class="slide-content">
+          <span class="slide-tag">Welcome to PAF-IAST</span>
+          <h1>Shaping <em>Innovators</em><br/>for Tomorrow</h1>
+          <p>Pak-Austria Fachhochschule — A premier institution committed to applied science, engineering excellence, and global collaboration.</p>
+          <div class="slide-btns">
+            <a href="#admissions" class="btn-primary">Explore Programs</a>
+            <a href="#about" class="btn-outline-white">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide" style="background-image:url('whole\ campus.png')">
+        <div class="slide-content">
+          <span class="slide-tag">Research &amp; Innovation</span>
+          <h1>Driving <em>Research</em><br/>for Real Impact</h1>
+          <p>Our research centers bridge academia and industry, solving Pakistan's most pressing challenges through applied research.</p>
+          <div class="slide-btns">
+            <a href="#research" class="btn-primary">Research Centers</a>
+            <a href="#contact" class="btn-outline-white">Contact Us</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide" style="background-image:url('c\ block\ a.png')">
+        <div class="slide-content">
+          <span class="slide-tag">Technology Park</span>
+          <h1>Industry-Academia<br/><em>Collaboration</em></h1>
+          <p>PAF-IAST Technology Park fosters entrepreneurship, startup culture, and deep ties between industry and academia.</p>
+          <div class="slide-btns">
+            <a href="#techpark" class="btn-primary">Technology Park</a>
+            <a href="#admissions" class="btn-outline-white">Apply Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slider-controls">
+      <button class="slider-prev" id="sliderPrev"><i class="fas fa-chevron-left"></i></button>
+      <div class="slider-dots" id="sliderDots">
+        <button class="dot active" data-index="0"></button>
+        <button class="dot" data-index="1"></button>
+        <button class="dot" data-index="2"></button>
+      </div>
+      <button class="slider-next" id="sliderNext"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- BREADCRUMB BAR -->
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <nav class="breadcrumbs">
+        <a href="#" class="bc-item active"><i class="fas fa-home"></i> Home</a>
+        <a href="#about" class="bc-item">About</a>
+        <a href="#study" class="bc-item">Study</a>
+        <a href="#admissions" class="bc-item">Admissions</a>
+        <a href="#research" class="bc-item">Research Centers</a>
+        <a href="#contact" class="bc-item">Contact Us</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- HIGHLIGHTS/STATS -->
+  <section class="highlights">
+    <div class="container">
+      <div class="highlights-grid">
+        <div class="stat-card" data-count="120" data-suffix="+">
+          <div class="stat-icon"><i class="fas fa-user-graduate"></i></div>
+          <div class="stat-number"><span class="counter">0</span><span class="suffix">+</span></div>
+          <div class="stat-label">PhD Faculty</div>
+        </div>
+        <div class="stat-card" data-count="5000" data-suffix="+">
+          <div class="stat-icon"><i class="fas fa-users"></i></div>
+          <div class="stat-number"><span class="counter">0</span><span class="suffix">+</span></div>
+          <div class="stat-label">Students</div>
+        </div>
+        <div class="stat-card" data-count="200" data-suffix="+">
+          <div class="stat-icon"><i class="fas fa-globe-europe"></i></div>
+          <div class="stat-number"><span class="counter">0</span><span class="suffix">+</span></div>
+          <div class="stat-label">International Students</div>
+        </div>
+        <div class="stat-card" data-count="3500" data-suffix="+">
+          <div class="stat-icon"><i class="fas fa-award"></i></div>
+          <div class="stat-number"><span class="counter">0</span><span class="suffix">+</span></div>
+          <div class="stat-label">Alumni</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about-section section-pad" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap reveal-left">
+          <div class="about-img-main">
+            <img src="austria.jpeg" alt="PAF-IAST Campus"/>
+          </div>
+          <div class="about-img-badge">
+            <span class="badge-year">Est.</span>
+            <span class="badge-num">2017</span>
+          </div>
+          <div class="about-img-overlay">
+            <img src="austrian student.png" alt="Campus"/>
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <div class="section-label">About PAF-IAST</div>
+          <h2>A Bridge Between<br/>Pakistan &amp; Austria</h2>
+          <p class="lead-text">Pak-Austria Fachhochschule Institute of Applied Sciences and Technology (PAF-IAST) is a public sector university established through a bilateral agreement between the governments of Pakistan and Austria.</p>
+          <p>Located in the scenic Haripur, KPK, PAF-IAST uniquely combines Austrian Fachhochschule principles with Pakistan's talent and ambition. The university offers programs in Engineering, Computing, and Management Sciences underpinned by strong industry partnerships and an international academic culture.</p>
+          <div class="about-features">
+            <div class="af-item"><i class="fas fa-check-circle"></i> HEC Recognized University</div>
+            <div class="af-item"><i class="fas fa-check-circle"></i> Austrian Education Standards</div>
+            <div class="af-item"><i class="fas fa-check-circle"></i> Industry-Linked Curriculum</div>
+            <div class="af-item"><i class="fas fa-check-circle"></i> International Collaborations</div>
+          </div>
+          <a href="#" class="btn-primary mt-20">Read More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section class="programs-section section-pad bg-light" id="study">
+    <div class="container">
+      <div class="section-header text-center reveal-up">
+        <div class="section-label">Academic Programs</div>
+        <h2>Choose Your Path to Excellence</h2>
+        <p>Explore our diverse range of programs designed with Austrian Fachhochschule methodology — applied, practical, and industry-relevant.</p>
+      </div>
+      <div class="programs-tabs">
+        <button class="prog-tab active" data-tab="ug">Undergraduate</button>
+        <button class="prog-tab" data-tab="grad">Graduate (MS)</button>
+        <button class="prog-tab" data-tab="pg">Postgraduate (PhD)</button>
+      </div>
+      <div class="programs-grid" id="programsGrid">
+        <div class="prog-card reveal-up" data-tab-content="ug">
+          <div class="prog-icon"><i class="fas fa-microchip"></i></div>
+          <h3>Electrical Engineering</h3>
+          <p>Power systems, electronics, telecommunications, and embedded systems with state-of-the-art labs.</p>
+          <div class="prog-meta"><span><i class="fas fa-clock"></i> 4 Years</span><span><i class="fas fa-graduation-cap"></i> BS</span></div>
+          <a href="#" class="prog-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="prog-card reveal-up" data-tab-content="ug">
+          <div class="prog-icon"><i class="fas fa-cogs"></i></div>
+          <h3>Mechanical Engineering</h3>
+          <p>Design, manufacturing, thermodynamics and materials science aligned with modern industry.</p>
+          <div class="prog-meta"><span><i class="fas fa-clock"></i> 4 Years</span><span><i class="fas fa-graduation-cap"></i> BS</span></div>
+          <a href="#" class="prog-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="prog-card reveal-up" data-tab-content="ug">
+          <div class="prog-icon"><i class="fas fa-laptop-code"></i></div>
+          <h3>Computer Science</h3>
+          <p>Software engineering, AI, data science, and cybersecurity for the digital era.</p>
+          <div class="prog-meta"><span><i class="fas fa-clock"></i> 4 Years</span><span><i class="fas fa-graduation-cap"></i> BS</span></div>
+          <a href="#" class="prog-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="prog-card reveal-up" data-tab-content="ug">
+          <div class="prog-icon"><i class="fas fa-industry"></i></div>
+          <h3>Industrial Engineering</h3>
+          <p>Operations research, production planning, quality management and supply chain.</p>
+          <div class="prog-meta"><span><i class="fas fa-clock"></i> 4 Years</span><span><i class="fas fa-graduation-cap"></i> BS</span></div>
+          <a href="#" class="prog-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="prog-card reveal-up" data-tab-content="ug">
+          <div class="prog-icon"><i class="fas fa-atom"></i></div>
+          <h3>Materials Science &amp; Eng.</h3>
+          <p>Advanced materials, nanotechnology, and sustainable material solutions.</p>
+          <div class="prog-meta"><span><i class="fas fa-clock"></i> 4 Years</span><span><i class="fas fa-graduation-cap"></i> BS</span></div>
+          <a href="#" class="prog-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="prog-card reveal-up" data-tab-content="ug">
+          <div class="prog-icon"><i class="fas fa-chart-line"></i></div>
+          <h3>Business Administration</h3>
+          <p>Management, finance, entrepreneurship and innovation with Austrian excellence.</p>
+          <div class="prog-meta"><span><i class="fas fa-clock"></i> 4 Years</span><span><i class="fas fa-graduation-cap"></i> BBA</span></div>
+          <a href="#" class="prog-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="prog-card reveal-up hidden" data-tab-content="grad">
+          <div class="prog-icon"><i class="fas fa-robot"></i></div>
+          <h3>MS Artificial Intelligence</h3>
+          <p>Advanced ML, deep learning, computer vision, and NLP for real-world AI solutions.</p>
+          <div class="prog-meta"><span><i class="fas fa-clock"></i> 2 Years</span><span><i class="fas fa-graduation-cap"></i> MS</span></div>
+          <a href="#" class="prog-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="prog-card reveal-up hidden" data-tab-content="grad">
+          <div class="prog-icon"><i class="fas fa-bolt"></i></div>
+          <h3>MS Electrical Engineering</h3>
+          <p>Power electronics, renewable energy, control engineering and embedded IoT.</p>
+          <div class="prog-meta"><span><i class="fas fa-clock"></i> 2 Years</span><span><i class="fas fa-graduation-cap"></i> MS</span></div>
+          <a href="#" class="prog-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="prog-card reveal-up hidden" data-tab-content="grad">
+          <div class="prog-icon"><i class="fas fa-project-diagram"></i></div>
+          <h3>MS Project Management</h3>
+          <p>Strategic planning, risk management, and organizational leadership.</p>
+          <div class="prog-meta"><span><i class="fas fa-clock"></i> 2 Years</span><span><i class="fas fa-graduation-cap"></i> MS</span></div>
+          <a href="#" class="prog-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="prog-card reveal-up hidden" data-tab-content="pg">
+          <div class="prog-icon"><i class="fas fa-flask"></i></div>
+          <h3>PhD Engineering</h3>
+          <p>Doctoral research with international supervision and deep industry collaboration.</p>
+          <div class="prog-meta"><span><i class="fas fa-clock"></i> 3–5 Years</span><span><i class="fas fa-graduation-cap"></i> PhD</span></div>
+          <a href="#" class="prog-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="prog-card reveal-up hidden" data-tab-content="pg">
+          <div class="prog-icon"><i class="fas fa-dna"></i></div>
+          <h3>PhD Computer Science</h3>
+          <p>Research in AI, cybersecurity, data science, and distributed systems.</p>
+          <div class="prog-meta"><span><i class="fas fa-clock"></i> 3–5 Years</span><span><i class="fas fa-graduation-cap"></i> PhD</span></div>
+          <a href="#" class="prog-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="prog-card reveal-up hidden" data-tab-content="pg">
+          <div class="prog-icon"><i class="fas fa-leaf"></i></div>
+          <h3>PhD Environmental Eng.</h3>
+          <p>Water resources, climate change, sustainability, and environmental impact research.</p>
+          <div class="prog-meta"><span><i class="fas fa-clock"></i> 3–5 Years</span><span><i class="fas fa-graduation-cap"></i> PhD</span></div>
+          <a href="#" class="prog-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADMISSIONS -->
+  <section class="admissions-section section-pad" id="admissions">
+    <div class="container">
+      <div class="admissions-grid">
+        <div class="adm-content reveal-left">
+          <div class="section-label">Admissions 2026</div>
+          <h2>Start Your Journey<br/>at PAF-IAST</h2>
+          <p>Applications are open for undergraduate, graduate, and doctoral programs. Take the first step toward world-class Austrian-standards education in KPK, Pakistan.</p>
+          <div class="adm-steps">
+            <div class="adm-step">
+              <div class="step-num">01</div>
+              <div class="step-info"><h4>Online Application</h4><p>Complete the online form with academic records and required documents.</p></div>
+            </div>
+            <div class="adm-step">
+              <div class="step-num">02</div>
+              <div class="step-info"><h4>Entry Test / Interview</h4><p>Appear in PAF-IAST entry test or submit NTS/HAT scores as required.</p></div>
+            </div>
+            <div class="adm-step">
+              <div class="step-num">03</div>
+              <div class="step-info"><h4>Merit List &amp; Enrollment</h4><p>Check merit list, pay admission fee, and complete enrollment.</p></div>
+            </div>
+          </div>
+          <div class="adm-deadline"><i class="fas fa-calendar-check"></i><span>Last Date to Apply: <strong>August 31, 2026</strong></span></div>
+          <a href="#" class="btn-primary">Apply Online</a>
+        </div>
+        <div class="adm-image reveal-right">
+          <img src="admission.png" alt="Students"/>
+          <div class="adm-float-card"><i class="fas fa-star"></i><div><strong>HEC Recognized</strong><span>All Programs Accredited</span></div></div>
+          <div class="adm-float-card2"><i class="fas fa-globe"></i><div><strong>Austrian Standard</strong><span>Fachhochschule Method</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section class="research-section section-pad bg-dark" id="research">
+    <div class="container">
+      <div class="section-header text-center reveal-up">
+        <div class="section-label light">Research &amp; Innovation</div>
+        <h2 class="light">Our Research Centers</h2>
+        <p class="light">Pioneering applied research creating real-world impact across engineering, computing, and technology.</p>
+      </div>
+      <div class="research-grid">
+        <div class="research-card reveal-up"><div class="rc-icon"><i class="fas fa-solar-panel"></i></div><h3>Energy Research Center</h3><p>Renewable energy, smart grids, power electronics, and sustainable energy systems for Pakistan's future.</p><a href="#" class="rc-link">Explore <i class="fas fa-arrow-right"></i></a></div>
+        <div class="research-card reveal-up"><div class="rc-icon"><i class="fas fa-brain"></i></div><h3>AI &amp; Data Science Lab</h3><p>Machine learning, computer vision, NLP, and big data analytics for industry and public sector.</p><a href="#" class="rc-link">Explore <i class="fas fa-arrow-right"></i></a></div>
+        <div class="research-card reveal-up"><div class="rc-icon"><i class="fas fa-shield-virus"></i></div><h3>Cybersecurity Research</h3><p>Digital security, ethical hacking, cryptography, and national cybersecurity capacity building.</p><a href="#" class="rc-link">Explore <i class="fas fa-arrow-right"></i></a></div>
+        <div class="research-card reveal-up"><div class="rc-icon"><i class="fas fa-microscope"></i></div><h3>Materials &amp; Nanotechnology</h3><p>Advanced materials characterization, nanocomposites, and surface engineering research.</p><a href="#" class="rc-link">Explore <i class="fas fa-arrow-right"></i></a></div>
+        <div class="research-card reveal-up"><div class="rc-icon"><i class="fas fa-water"></i></div><h3>Environmental Engineering</h3><p>Water treatment, environmental monitoring, climate adaptation, and sustainable infrastructure.</p><a href="#" class="rc-link">Explore <i class="fas fa-arrow-right"></i></a></div>
+        <div class="research-card reveal-up"><div class="rc-icon"><i class="fas fa-rocket"></i></div><h3>Innovation &amp; Entrepreneurship</h3><p>Startup incubation, technology transfer, IP management, and entrepreneurial ecosystem.</p><a href="#" class="rc-link">Explore <i class="fas fa-arrow-right"></i></a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH PARK -->
+  <section class="techpark-section section-pad" id="techpark">
+    <div class="container">
+      <div class="techpark-grid">
+        <div class="tp-content reveal-left">
+          <div class="section-label">Technology Park</div>
+          <h2>Where Industry<br/>Meets Academia</h2>
+          <p>The PAF-IAST Technology Park is a vibrant ecosystem bringing together academia, industry, and startups. It provides infrastructure, mentoring, and resources to transform ideas into market-ready innovations.</p>
+          <div class="tp-features">
+            <div class="tp-feat"><i class="fas fa-building"></i><span>Incubation Facilities</span></div>
+            <div class="tp-feat"><i class="fas fa-handshake"></i><span>Industry Partnerships</span></div>
+            <div class="tp-feat"><i class="fas fa-lightbulb"></i><span>Startup Mentoring</span></div>
+            <div class="tp-feat"><i class="fas fa-seedling"></i><span>Investment Access</span></div>
+          </div>
+          <a href="#" class="btn-primary">Learn About Tech Park</a>
+        </div>
+        <div class="tp-image-wrap reveal-right">
+          <img src="bic.png" alt="Technology Park"/>
+          <div class="tp-badge"><i class="fas fa-lightbulb"></i><span>Innovation Hub</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="news-section section-pad bg-light" id="news">
+    <div class="container">
+      <div class="section-header text-center reveal-up">
+        <div class="section-label">Latest Updates</div>
+        <h2>News &amp; Events</h2>
+        <p>Stay updated with the latest happenings, achievements, and opportunities at PAF-IAST.</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card reveal-up">
+          <div class="news-img" style="background-image:url('images/TechVlley.jpg')"><span class="news-cat">Event</span></div>
+          <div class="news-body">
+            <div class="news-date"><i class="fas fa-calendar"></i> January 15, 2024</div>
+            <h3>TechValley and Google team visit</h3>
+            <p>Faculty and students present breakthrough research attracting industry leaders and international academics.</p>
+            <a href="#" class="news-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="news-card reveal-up">
+          <div class="news-img" style="background-image:url('images/laptop.jpg')"><span class="news-cat">Achievement</span></div>
+          <div class="news-body">
+            <div class="news-date"><i class="fas fa-calendar"></i> December 20, 2023</div>
+            <h3>Prime Minister’s Youth Laptop Scheme 2025</h3>
+            <p>PAF-IAST engineering students secured first place in the National Robotics Championship in Islamabad.</p>
+            <a href="#" class="news-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="news-card reveal-up">
+          <div class="news-img" style="background-image:url('images/polymer\ enginnering.jpeg')"><span class="news-cat">Partnership</span></div>
+          <div class="news-body">
+            <div class="news-date"><i class="fas fa-calendar"></i> November 5, 2023</div>
+            <h3>Information Session B.Eng in Applied Polymer Engineering</h3>
+            <p>PAF-IAST expands international footprint with MoU for student and faculty exchange.</p>
+            <a href="#" class="news-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+      <div class="text-center mt-40"><a href="#" class="btn-outline">View All News &amp; Events</a></div>
+    </div>
+  </section>
+
+  <!-- INTERNATIONAL -->
+
+<section class="international-section section-pad" id="international">
+  <div class="container">
+    <div class="section-header text-center reveal-up">
+      <div class="section-label">Global Connections</div>
+      <h2>International Collaborations</h2>
+      <p>PAF-IAST maintains strong partnerships with universities, research institutions, and industry globally.</p>
+    </div>
+
+    <div class="international-image-box reveal-up">
+      <img src="collaboration.png" 
+           alt="International Collaborations Logos"
+           class="international-image">
+    </div>
+
+  </div>
+</section>
+
+<!-- FACULTY SECTION -->
+<section class="faculty-section section-pad bg-light" id="faculty">
+  <div class="container">
+
+    <div class="section-header text-center reveal-up">
+      <div class="section-label">Our Experts</div>
+      <h2>Meet Our Distinguished Faculty</h2>
+      <p>Highly qualified professors and researchers committed to academic excellence and innovation.</p>
+    </div>
+
+    <div class="faculty-grid">
+
+      <!-- Faculty Card 1 -->
+      <div class="faculty-card reveal-up">
+        <div class="faculty-img">
+          <img src="dean.jpg" alt="Faculty">
+        </div>
+        <div class="faculty-info">
+          <h3>Dr. Sharifullah Khan</h3>
+          <span class="faculty-role">Professor & Dean</span>
+          <p>PhD in Computer Science</p>
+          <div class="faculty-social">
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Faculty Card 2 -->
+      <div class="faculty-card reveal-up">
+        <div class="faculty-img">
+          <img src="dr arshad.jpg" alt="Faculty">
+        </div>
+        <div class="faculty-info">
+          <h3>Dr. Arshad Iqbal</h3>
+          <span class="faculty-role">Assistant Professor – Computer Science</span>
+          <p>PhD in Electrical and Electronics Engineering</p>
+          <div class="faculty-social">
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Faculty Card 3 -->
+      <div class="faculty-card reveal-up">
+        <div class="faculty-img">
+          <img src="dr waheed.png" alt="Faculty">
+        </div>
+        <div class="faculty-info">
+          <h3>Dr. Abdul Waheed</h3>
+          <span class="faculty-role">Associate Professor</span>
+          <p>PhD in Wireless Sensor Networks</p>
+          <div class="faculty-social">
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Faculty Card 4 -->
+      <div class="faculty-card reveal-up">
+        <div class="faculty-img">
+          <img src="Dr Zubair.jpg" alt="Faculty">
+        </div>
+        <div class="faculty-info">
+          <h3>Dr. Muhammad Zubair Khan</h3>
+          <span class="faculty-role">Assistant Professor</span>
+          <p>PhD in Advanced Energy & System Technology</p>
+          <div class="faculty-social">
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- CONTACT -->
+  <section class="contact-section section-pad bg-light" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="section-label">Get In Touch</div>
+          <h2>Contact Us</h2>
+          <p>Have questions about admissions, programs, or research collaborations? Our team will respond promptly.</p>
+          <div class="ci-items">
+            <div class="ci-item"><div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div><div><h4>Address</h4><p>Mang, Tehsil Khanpur, Haripur, KPK, Pakistan</p></div></div>
+            <div class="ci-item"><div class="ci-icon"><i class="fas fa-phone-alt"></i></div><div><h4>Phone</h4><p>+92-51-9891200</p></div></div>
+            <div class="ci-item"><div class="ci-icon"><i class="fas fa-envelope"></i></div><div><h4>Email</h4><p>info@paf-iast.edu.pk</p></div></div>
+            <div class="ci-item"><div class="ci-icon"><i class="fas fa-clock"></i></div><div><h4>Office Hours</h4><p>Mon–Fri: 8:00 AM – 4:00 PM</p></div></div>
+          </div>
+          <div class="contact-socials">
+            <a href="#" class="cs-btn"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="cs-btn"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="cs-btn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="cs-btn"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal-right">
+          <form id="contactForm" class="contact-form" novalidate>
+            <h3>Send Us a Message</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name <span class="req">*</span></label>
+                <input type="text" id="name" name="name" placeholder="Your full name"/>
+                <span class="err-msg" id="nameErr"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address <span class="req">*</span></label>
+                <input type="email" id="email" name="email" placeholder="your@email.com"/>
+                <span class="err-msg" id="emailErr"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject <span class="req">*</span></label>
+              <input type="text" id="subject" name="subject" placeholder="How can we help?"/>
+              <span class="err-msg" id="subjectErr"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message <span class="req">*</span></label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message (minimum 20 characters)..."></textarea>
+              <span class="err-msg" id="messageErr"></span>
+            </div>
+            <div class="form-check">
+              <input type="checkbox" id="privacy" name="privacy"/>
+              <label for="privacy">I agree to the <a href="#">Privacy Policy</a></label>
+              <span class="err-msg" id="privacyErr"></span>
+            </div>
+            <button type="submit" class="btn-submit" id="submitBtn">
+              <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+              <span class="btn-loading" style="display:none"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+            </button>
+            <div class="form-success" id="formSuccess" style="display:none">
+              <i class="fas fa-check-circle"></i>
+              <div><strong>Message Sent!</strong> Thank you for contacting us. We'll respond within 24 hours.</div>
+            </div>
+            <div class="form-error" id="formError" style="display:none">
+              <i class="fas fa-exclamation-circle"></i>
+              <div><strong>Error!</strong> Please try again or email info@paf-iast.edu.pk</div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-about">
+            <div class="footer-logo"><span class="fl-abbr">PAF-IAST</span><span class="fl-name">Pak-Austria Fachhochschule</span></div>
+            <p>A premier institute of applied sciences established through Pakistan-Austria bilateral collaboration, committed to excellence in education, research, and innovation.</p>
+            <div class="footer-socials">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+          <div class="footer-links-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#about">About PAF-IAST</a></li>
+              <li><a href="#study">Academic Programs</a></li>
+              <li><a href="#admissions">Admissions</a></li>
+              <li><a href="#research">Research Centers</a></li>
+              <li><a href="#techpark">Technology Park</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="#">LMS Portal</a></li>
+              <li><a href="#">Student Portal</a></li>
+              <li><a href="#">Faculty Portal</a></li>
+              <li><a href="#">Alumni Network</a></li>
+              <li><a href="#">Library</a></li>
+              <li><a href="#">Tenders</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h4>Contact</h4>
+            <div class="footer-contact-info">
+              <p><i class="fas fa-map-marker-alt"></i> Mang, Haripur, KPK, Pakistan</p>
+              <p><i class="fas fa-phone-alt"></i> +92-51-9891200</p>
+              <p><i class="fas fa-envelope"></i> info@paf-iast.edu.pk</p>
+            </div>
+            <div class="footer-accreditation">
+              <span class="acc-badge">HEC Recognized</span>
+              <span class="acc-badge">ISO Certified</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2024 Pak-Austria Fachhochschule Institute of Applied Sciences and Technology. All rights reserved.</p>
+        <div class="fb-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    (function () {
+      emailjs.init("c_FgPgOodbu4YsQP5"); // ✅ ONLY INIT HERE
+    })();
+  </script>
+
+  <style>
+    .message { display: none; padding: 12px; margin-top: 15px; }
+    .success { background: #d4edda; color: #155724; }
+    .error { background: #f8d7da; color: #721c24; }
+    .loading { display: none; }
+  </style>
+</head>
+
+<body>
+
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Your Name" required />
+    <input type="email" id="email" placeholder="Your Email" required />
+    <input type="text" id="subject" placeholder="Subject" required />
+    <textarea id="message" placeholder="Message" required></textarea>
+
+    <button type="submit" id="submitBtn">
+      <span class="btn-text">Send Message</span>
+      <span class="loading">Sending...</span>
+    </button>
+  </form>
+
+  <div id="formSuccess" class="message success">
+    ✅ Message sent successfully!
+  </div>
+
+  <div id="formError" class="message error">
+    ❌ Failed to send message. Try again.
+  </div>
+
+<!-- Make sure your JS file remains last -->
+  <script src="script.js"></script>
+</body>
+</html>
